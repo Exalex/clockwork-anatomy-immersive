@@ -23,7 +23,7 @@ version:
 build:
   repo_url: "https://github.com/Exalex/clockwork-anatomy-immersive"
   repo_visibility: "public"
-  commit_sha: "5d94d5eb8f173c347b58a624ca413f0ea48d523a"
+  commit_sha: "f6696e8a9f49a4a747c9938a61c1b030dbaae302"
   tech_stack: "unity"
   ai_tool: "Antigravity CLI"
   ai_model: "Gemini"
