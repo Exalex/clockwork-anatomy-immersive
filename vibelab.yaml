@@ -15,15 +15,15 @@ app:
   videos: []
 
 version:
-  name: "V1.0.0"
-  notes: "首发版本 V1.0.0：1. 上线瑞士陀飞轮机械表机芯、四冲程透明内燃机、工业行星差分齿轮箱三大程序化精密展馆；2. 实现 1:1 桌面拆解台 ↔ 100× 蚁人入舱双尺度无缝穿梭与 0.05× 子弹时间引擎；3. 内置凝视实时遥测 HUD、3D 空间机械声效合成器与机芯零件复原拼装挑战关卡；4. 开源 MIT 参数化渐开线齿轮生成与运动学求解库 ProceduralGearKinematics。"
+  name: "V1.1.0"
+  notes: "V1.1.0 质感升级：1. 重建制表级 PBR 材质库（日内瓦条纹桥板、鱼鳞纹主夹板、拉丝黄铜、镜面蓝钢、红宝石轴承）并修复全部网格切线，法线贴图生效；2. 新增程序化 2:1 HDR 影棚 IBL 环境反射与暖金主光/青蓝轮廓光/底部补光三层布光；3. 重构瑞士陀飞轮主机芯层叠结构（主夹板、黄金套筒、摆轮配重、擒纵叉瓦）；4. 极简贴边玻璃 HUD，控制项收入可展开抽屉，中央视野完整留给 3 米机芯。"
   contact_email: "spacepro@example.com"
   review_notes: "PICO Space Pro / PICO OS 6 全空间沉浸式教育机械解剖应用（Unity 6 URP OpenXR Full Space）。"
 
 build:
   repo_url: "https://github.com/spacepro-studio/clockwork-anatomy-immersive"
   repo_visibility: "public"
-  commit_sha: "08edab3f4bdaa23f8d1da9f7e5b6ef0aceff2eef"
+  commit_sha: "5d94d5eb8f173c347b58a624ca413f0ea48d523a"
   tech_stack: "unity"
   ai_tool: "Antigravity CLI"
   ai_model: "Gemini"
