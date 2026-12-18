@@ -21,7 +21,7 @@ version:
   review_notes: "PICO Space Pro / PICO OS 6 全空间沉浸式教育机械解剖应用（Unity 6 URP OpenXR Full Space）。"
 
 build:
-  repo_url: "https://github.com/spacepro-studio/clockwork-anatomy-immersive"
+  repo_url: "https://github.com/Exalex/clockwork-anatomy-immersive"
   repo_visibility: "public"
   commit_sha: "5d94d5eb8f173c347b58a624ca413f0ea48d523a"
   tech_stack: "unity"
