@@ -1,0 +1,35 @@
+app:
+  name: "微观机械殿堂 Clockwork Anatomy Studio"
+  slogan: "100×蚁人入舱精密机芯奇观 · 瑞士陀飞轮/透明四冲程引擎/行星齿轮箱 · 0.05×子弹时间"
+  description: "【PICO Space Program 参赛作品】微观机械殿堂（Clockwork Anatomy Studio）是专为 PICO Space Pro 打造的空间精密机械解剖沉浸奇观：1. 瑞士陀飞轮机械表机芯：拉丝黄铜渐开线齿轮组、主发条盒、中心过轮、15齿瑞士杠杆擒纵轮、宝玑游丝摆轮（18,000/28,800 vph 可切换）、烤蓝精钢四臂框架与一字槽螺钉、发光合成红宝石轴承；2. 四冲程透明硼硅内燃机：双缸锻造曲轴连杆、铝活塞往复、2:1 凸轮正时配气、螺旋气门弹簧与透明玻璃气缸点火爆燃光效；3. 工业行星差分齿轮箱：18T 太阳轮 + 3×24T 行星轮 + 66T 内齿圈，严格满足 Zr = Zs + 2Zp 零穿模多模式传动；4. 双尺度无缝穿梭与 0.05× 子弹时间：一键在 1:1 60cm 桌面拆解台与 100× 蚁人 3 米机械殿堂间丝滑穿梭，凝视部件实时弹出青金色动力学遥测与 3D HRTF 空间声场；5. 机芯零件复原拼装挑战（30 分钟+ 可玩深度）与 MIT 开源程序化引擎 ProceduralGearKinematics。"
+  tags:
+    - vibelab_server_vibe_app_tag_education
+  category: "application"
+  icon: "./docs/store/icon_1024.png"
+  landscape: "./docs/store/poster_2560x1440.png"
+  detail_images:
+    - "./docs/store/shot_01_tourbillon_2560x1440.png"
+    - "./docs/store/shot_02_engine_2560x1440.png"
+    - "./docs/store/shot_03_planetary_2560x1440.png"
+    - "./docs/store/shot_04_challenge_2560x1440.png"
+  videos: []
+
+version:
+  name: "V1.0.0"
+  notes: "首发版本 V1.0.0：1. 上线瑞士陀飞轮机械表机芯、四冲程透明内燃机、工业行星差分齿轮箱三大程序化精密展馆；2. 实现 1:1 桌面拆解台 ↔ 100× 蚁人入舱双尺度无缝穿梭与 0.05× 子弹时间引擎；3. 内置凝视实时遥测 HUD、3D 空间机械声效合成器与机芯零件复原拼装挑战关卡；4. 开源 MIT 参数化渐开线齿轮生成与运动学求解库 ProceduralGearKinematics。"
+  contact_email: "spacepro@example.com"
+  review_notes: "PICO Space Pro / PICO OS 6 全空间沉浸式教育机械解剖应用（Unity 6 URP OpenXR Full Space）。"
+
+build:
+  repo_url: "https://github.com/spacepro-studio/clockwork-anatomy-immersive"
+  repo_visibility: "public"
+  commit_sha: "08edab3f4bdaa23f8d1da9f7e5b6ef0aceff2eef"
+  tech_stack: "unity"
+  ai_tool: "Antigravity CLI"
+  ai_model: "Gemini"
+  features:
+    - hand_tracking
+    - eye_tracking
+    - mixed_reality
+    - controller_support
+  teammates: []
